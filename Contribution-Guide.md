@@ -2,7 +2,7 @@ Welcome to the dl-interpretability-suite wiki!
 
 ## Stack
 * Python 3.6+
-* PyTorch
+* PyTorch 1.5.1
 * Flask
 * React
 
